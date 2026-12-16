@@ -29,4 +29,4 @@ Daily meteorological records from multiple stations, 2018–2024 (rainfall, temp
 <img width="468" height="173" alt="Summary figure" src="https://github.com/user-attachments/assets/e7a7f303-5969-4952-81c3-a36bb29441ef" />
 
 ## Author
-Maryam Alburai, MSc Mathematics & Statistics ([github.com/mrymyosef](https://github.com/mrymyosef))
+Maryam Alburai, MSc Mathematics ([github.com/mrymyosef](https://github.com/mrymyosef))
